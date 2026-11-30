@@ -1,4 +1,6 @@
 <?php
+require_once '/var/www/src/config/session.php';
+
 $pageTitle = 'Trang chủ';
 
 require_once '/var/www/src/includes/frontend/header.php';
